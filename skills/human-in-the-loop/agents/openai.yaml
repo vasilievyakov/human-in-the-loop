@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human in the Loop"
+  short_description: "One-off browser page to collect your feedback"
+  default_prompt: "Use $human-in-the-loop to build a page where I can review and answer these items."
